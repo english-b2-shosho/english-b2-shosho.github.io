@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.thesho.mofakera2027",
+    "sha256_cert_fingerprints": ["6C:AD:52:7E:BC:99:EB:75:9A:A0:68:C4:CB:22:F8:DD:A4:56:C5:D6:58:CB:7E:CA:37:AA:39:49:86:CF:A1:05"]
+  }
+}]
